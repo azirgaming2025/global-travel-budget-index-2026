@@ -1,0 +1,198 @@
+Rank,Country,ISO2,Continent,Subregion,Daily_Budget_USD,Hotel_Avg_USD,Meals_Avg_USD,Transit_Avg_USD,Activities_Avg_USD,Affordability_Tier,Verified_Places
+1,"Bolivia",BO,"Americas","South America",42,20,12,5,5,"Ultra Budget ($)",37
+2,"Cambodia",KH,"Asia","South-Eastern Asia",42,20,12,5,5,"Ultra Budget ($)",35
+3,"India",IN,"Asia","Southern Asia",42,20,12,5,5,"Ultra Budget ($)",102
+4,"Indonesia",ID,"Asia","South-Eastern Asia",42,20,12,5,5,"Ultra Budget ($)",86
+5,"Laos",LA,"Asia","South-Eastern Asia",42,20,12,5,5,"Ultra Budget ($)",34
+6,"Nepal",NP,"Asia","Southern Asia",42,20,12,5,5,"Ultra Budget ($)",38
+7,"Pakistan",PK,"Asia","Southern Asia",42,20,12,5,5,"Ultra Budget ($)",56
+8,"Vietnam",VN,"Asia","South-Eastern Asia",42,20,12,5,5,"Ultra Budget ($)",68
+9,"Afghanistan",AF,"Asia","Southern Asia",44,21,12,5,5,"Ultra Budget ($)",30
+10,"Bangladesh",BD,"Asia","Southern Asia",44,21,12,5,5,"Ultra Budget ($)",34
+11,"Bhutan",BT,"Asia","Southern Asia",44,21,12,5,5,"Ultra Budget ($)",36
+12,"Iran",IR,"Middle East","Southern Asia",44,21,12,5,5,"Ultra Budget ($)",47
+13,"Maldives",MV,"Asia","Southern Asia",44,21,12,5,5,"Ultra Budget ($)",33
+14,"Sri Lanka",LK,"Asia","Southern Asia",44,21,12,5,5,"Ultra Budget ($)",62
+15,"Brunei",BN,"Asia","South-Eastern Asia",50,24,14,6,6,"Budget-Friendly ($$)",34
+16,"Malaysia",MY,"Asia","South-Eastern Asia",50,24,14,6,6,"Budget-Friendly ($$)",72
+17,"Myanmar",MM,"Asia","South-Eastern Asia",50,24,14,6,6,"Budget-Friendly ($$)",34
+18,"Philippines",PH,"Asia","South-Eastern Asia",50,24,14,6,6,"Budget-Friendly ($$)",102
+19,"Thailand",TH,"Asia","South-Eastern Asia",50,24,14,6,6,"Budget-Friendly ($$)",75
+20,"Timor-Leste",TL,"Asia","South-Eastern Asia",50,24,14,6,6,"Budget-Friendly ($$)",38
+21,"Benin",BJ,"Africa","Western Africa",53,25,15,6,6,"Budget-Friendly ($$)",34
+22,"Burkina Faso",BF,"Africa","Western Africa",53,25,15,6,6,"Budget-Friendly ($$)",34
+23,"Cabo Verde",CV,"Africa","Western Africa",53,25,15,6,6,"Budget-Friendly ($$)",36
+24,"Cote d'Ivoire",CI,"Africa","Western Africa",53,25,15,6,6,"Budget-Friendly ($$)",35
+25,"Gambia",GM,"Africa","Western Africa",53,25,15,6,6,"Budget-Friendly ($$)",34
+26,"Ghana",GH,"Africa","Western Africa",53,25,15,6,6,"Budget-Friendly ($$)",38
+27,"Guinea",GN,"Africa","Western Africa",53,25,15,6,6,"Budget-Friendly ($$)",34
+28,"Guinea-Bissau",GW,"Africa","Western Africa",53,25,15,6,6,"Budget-Friendly ($$)",34
+29,"Liberia",LR,"Africa","Western Africa",53,25,15,6,6,"Budget-Friendly ($$)",34
+30,"Mali",ML,"Africa","Western Africa",53,25,15,6,6,"Budget-Friendly ($$)",34
+31,"Mauritania",MR,"Africa","Western Africa",53,25,15,6,6,"Budget-Friendly ($$)",34
+32,"Niger",NE,"Africa","Western Africa",53,25,15,6,6,"Budget-Friendly ($$)",34
+33,"Nigeria",NG,"Africa","Western Africa",53,25,15,6,6,"Budget-Friendly ($$)",46
+34,"Senegal",SN,"Africa","Western Africa",53,25,15,6,6,"Budget-Friendly ($$)",34
+35,"Sierra Leone",SL,"Africa","Western Africa",53,25,15,6,6,"Budget-Friendly ($$)",30
+36,"Togo",TG,"Africa","Western Africa",53,25,15,6,6,"Budget-Friendly ($$)",34
+37,"Kazakhstan",KZ,"Asia","Central Asia",57,27,16,7,7,"Budget-Friendly ($$)",36
+38,"Kyrgyzstan",KG,"Asia","Central Asia",57,27,16,7,7,"Budget-Friendly ($$)",34
+39,"Tajikistan",TJ,"Asia","Central Asia",57,27,16,7,7,"Budget-Friendly ($$)",34
+40,"Turkmenistan",TM,"Asia","Central Asia",57,27,16,7,7,"Budget-Friendly ($$)",32
+41,"Uzbekistan",UZ,"Asia","Central Asia",57,27,16,7,7,"Budget-Friendly ($$)",45
+42,"Algeria",DZ,"Africa","Northern Africa",61,29,17,7,7,"Budget-Friendly ($$)",34
+43,"Burundi",BI,"Africa","Eastern Africa",61,29,17,7,7,"Budget-Friendly ($$)",34
+44,"Comoros",KM,"Africa","Eastern Africa",61,29,17,7,7,"Budget-Friendly ($$)",34
+45,"Djibouti",DJ,"Africa","Eastern Africa",61,29,17,7,7,"Budget-Friendly ($$)",34
+46,"Egypt",EG,"Africa","Northern Africa",61,29,17,7,7,"Budget-Friendly ($$)",76
+47,"Eritrea",ER,"Africa","Eastern Africa",61,29,17,7,7,"Budget-Friendly ($$)",31
+48,"Ethiopia",ET,"Africa","Eastern Africa",61,29,17,7,7,"Budget-Friendly ($$)",36
+49,"Kenya",KE,"Africa","Eastern Africa",61,29,17,7,7,"Budget-Friendly ($$)",35
+50,"Libya",LY,"Africa","Northern Africa",61,29,17,7,7,"Budget-Friendly ($$)",34
+51,"Madagascar",MG,"Africa","Eastern Africa",61,29,17,7,7,"Budget-Friendly ($$)",32
+52,"Malawi",MW,"Africa","Eastern Africa",61,29,17,7,7,"Budget-Friendly ($$)",31
+53,"Mauritius",MU,"Africa","Eastern Africa",61,29,17,7,7,"Budget-Friendly ($$)",34
+54,"Morocco",MA,"Africa","Northern Africa",61,29,17,7,7,"Budget-Friendly ($$)",74
+55,"Mozambique",MZ,"Africa","Eastern Africa",61,29,17,7,7,"Budget-Friendly ($$)",34
+56,"Rwanda",RW,"Africa","Eastern Africa",61,29,17,7,7,"Budget-Friendly ($$)",34
+57,"Seychelles",SC,"Africa","Eastern Africa",61,29,17,7,7,"Budget-Friendly ($$)",34
+58,"Somalia",SO,"Africa","Eastern Africa",61,29,17,7,7,"Budget-Friendly ($$)",34
+59,"Sudan",SD,"Africa","Northern Africa",61,29,17,7,7,"Budget-Friendly ($$)",34
+60,"Tanzania",TZ,"Africa","Eastern Africa",61,29,17,7,7,"Budget-Friendly ($$)",38
+61,"Tunisia",TN,"Africa","Northern Africa",61,29,17,7,7,"Budget-Friendly ($$)",39
+62,"Uganda",UG,"Africa","Eastern Africa",61,29,17,7,7,"Budget-Friendly ($$)",50
+63,"Zambia",ZM,"Africa","Eastern Africa",61,29,17,7,7,"Budget-Friendly ($$)",34
+64,"Zimbabwe",ZW,"Africa","Eastern Africa",61,29,17,7,7,"Budget-Friendly ($$)",34
+65,"Angola",AO,"Africa","Middle Africa",66,32,18,8,8,"Budget-Friendly ($$)",34
+66,"Cameroon",CM,"Africa","Middle Africa",66,32,18,8,8,"Budget-Friendly ($$)",34
+67,"Central African Republic",CF,"Africa","Middle Africa",66,32,18,8,8,"Budget-Friendly ($$)",34
+68,"Chad",TD,"Africa","Middle Africa",66,32,18,8,8,"Budget-Friendly ($$)",34
+69,"Congo, Democratic Republic of the",CD,"Africa","Middle Africa",66,32,18,8,8,"Budget-Friendly ($$)",43
+70,"Congo, Republic of the",CG,"Africa","Middle Africa",66,32,18,8,8,"Budget-Friendly ($$)",34
+71,"Equatorial Guinea",GQ,"Africa","Middle Africa",66,32,18,8,8,"Budget-Friendly ($$)",34
+72,"Gabon",GA,"Africa","Middle Africa",66,32,18,8,8,"Budget-Friendly ($$)",34
+73,"Sao Tome and Principe",ST,"Africa","Middle Africa",66,32,18,8,8,"Budget-Friendly ($$)",34
+74,"South Sudan",SS,"Africa","Middle Africa",66,32,18,8,8,"Budget-Friendly ($$)",34
+75,"Belize",BZ,"Americas","Central America",72,35,20,9,9,"Budget-Friendly ($$)",33
+76,"Costa Rica",CR,"Americas","Central America",72,35,20,9,9,"Budget-Friendly ($$)",40
+77,"El Salvador",SV,"Americas","Central America",72,35,20,9,9,"Budget-Friendly ($$)",33
+78,"Guatemala",GT,"Americas","Central America",72,35,20,9,9,"Budget-Friendly ($$)",38
+79,"Honduras",HN,"Americas","Central America",72,35,20,9,9,"Budget-Friendly ($$)",34
+80,"Nicaragua",NI,"Americas","Central America",72,35,20,9,9,"Budget-Friendly ($$)",34
+81,"Panama",PA,"Americas","Central America",72,35,20,9,9,"Budget-Friendly ($$)",34
+82,"Argentina",AR,"Americas","South America",75,36,21,9,9,"Budget-Friendly ($$)",67
+83,"Brazil",BR,"Americas","South America",75,36,21,9,9,"Budget-Friendly ($$)",70
+84,"Chile",CL,"Americas","South America",75,36,21,9,9,"Budget-Friendly ($$)",66
+85,"Colombia",CO,"Americas","South America",75,36,21,9,9,"Budget-Friendly ($$)",32
+86,"Ecuador",EC,"Americas","South America",75,36,21,9,9,"Budget-Friendly ($$)",30
+87,"Guyana",GY,"Americas","South America",75,36,21,9,9,"Budget-Friendly ($$)",40
+88,"Paraguay",PY,"Americas","South America",75,36,21,9,9,"Budget-Friendly ($$)",34
+89,"Peru",PE,"Americas","South America",75,36,21,9,9,"Budget-Friendly ($$)",74
+90,"Suriname",SR,"Americas","South America",75,36,21,9,9,"Budget-Friendly ($$)",36
+91,"Uruguay",UY,"Americas","South America",75,36,21,9,9,"Budget-Friendly ($$)",39
+92,"Venezuela",VE,"Americas","South America",75,36,21,9,9,"Budget-Friendly ($$)",41
+93,"Botswana",BW,"Africa","Southern Africa",77,37,22,9,9,"Budget-Friendly ($$)",34
+94,"Eswatini",SZ,"Africa","Southern Africa",77,37,22,9,9,"Budget-Friendly ($$)",34
+95,"Lesotho",LS,"Africa","Southern Africa",77,37,22,9,9,"Budget-Friendly ($$)",34
+96,"Namibia",NA,"Africa","Southern Africa",77,37,22,9,9,"Budget-Friendly ($$)",36
+97,"South Africa",ZA,"Africa","Southern Africa",77,37,22,9,9,"Budget-Friendly ($$)",95
+98,"Belarus",BY,"Europe","Eastern Europe",83,40,23,10,10,"Moderate ($$$)",34
+99,"Moldova",MD,"Europe","Eastern Europe",83,40,23,10,10,"Moderate ($$$)",42
+100,"Russia",RU,"Europe","Eastern Europe",83,40,23,10,10,"Moderate ($$$)",51
+101,"Ukraine",UA,"Europe","Eastern Europe",83,40,23,10,10,"Moderate ($$$)",41
+102,"Albania",AL,"Europe","Southeast Europe",94,45,26,11,11,"Moderate ($$$)",62
+103,"Austria",AT,"Europe","Central Europe",94,45,26,11,11,"Moderate ($$$)",77
+104,"Bosnia and Herzegovina",BA,"Europe","Southeast Europe",94,45,26,11,11,"Moderate ($$$)",63
+105,"Bulgaria",BG,"Europe","Southeast Europe",94,45,26,11,11,"Moderate ($$$)",64
+106,"Canada",CA,"Americas","North America",94,45,26,11,11,"Moderate ($$$)",93
+107,"Croatia",HR,"Europe","Southeast Europe",94,45,26,11,11,"Moderate ($$$)",85
+108,"Czechia",CZ,"Europe","Central Europe",94,45,26,11,11,"Moderate ($$$)",38
+109,"Hungary",HU,"Europe","Central Europe",94,45,26,11,11,"Moderate ($$$)",34
+110,"Kosovo",XK,"Europe","Southeast Europe",94,45,26,11,11,"Moderate ($$$)",46
+111,"Mexico",MX,"Americas","North America",94,45,26,11,11,"Moderate ($$$)",79
+112,"Montenegro",ME,"Europe","Southeast Europe",94,45,26,11,11,"Moderate ($$$)",35
+113,"North Macedonia",MK,"Europe","Southeast Europe",94,45,26,11,11,"Moderate ($$$)",43
+114,"Poland",PL,"Europe","Central Europe",94,45,26,11,11,"Moderate ($$$)",45
+115,"Romania",RO,"Europe","Southeast Europe",94,45,26,11,11,"Moderate ($$$)",43
+116,"Serbia",RS,"Europe","Southeast Europe",94,45,26,11,11,"Moderate ($$$)",43
+117,"Slovakia",SK,"Europe","Central Europe",94,45,26,11,11,"Moderate ($$$)",42
+118,"Slovenia",SI,"Europe","Central Europe",94,45,26,11,11,"Moderate ($$$)",51
+119,"Turkey",TR,"Middle East","Global",94,45,26,11,11,"Moderate ($$$)",65
+120,"United States of America (USA)",US,"Americas","North America",94,45,26,11,11,"Moderate ($$$)",102
+121,"Armenia",AM,"Asia","Western Asia",105,50,29,13,13,"Moderate ($$$)",50
+122,"Azerbaijan",AZ,"Asia","Western Asia",105,50,29,13,13,"Moderate ($$$)",54
+123,"Bahrain",BH,"Middle East","Western Asia",105,50,29,13,13,"Moderate ($$$)",34
+124,"Georgia",GE,"Asia","Western Asia",105,50,29,13,13,"Moderate ($$$)",42
+125,"Iraq",IQ,"Middle East","Western Asia",105,50,29,13,13,"Moderate ($$$)",38
+126,"Israel",IL,"Middle East","Western Asia",105,50,29,13,13,"Moderate ($$$)",38
+127,"Jordan",JO,"Middle East","Western Asia",105,50,29,13,13,"Moderate ($$$)",34
+128,"Kuwait",KW,"Middle East","Western Asia",105,50,29,13,13,"Moderate ($$$)",32
+129,"Lebanon",LB,"Middle East","Western Asia",105,50,29,13,13,"Moderate ($$$)",42
+130,"Oman",OM,"Middle East","Western Asia",105,50,29,13,13,"Moderate ($$$)",34
+131,"Palestine",PS,"Middle East","Western Asia",105,50,29,13,13,"Moderate ($$$)",38
+132,"Qatar",QA,"Middle East","Western Asia",105,50,29,13,13,"Moderate ($$$)",34
+133,"Saudi Arabia",SA,"Middle East","Western Asia",105,50,29,13,13,"Moderate ($$$)",37
+134,"Syria",SY,"Middle East","Western Asia",105,50,29,13,13,"Moderate ($$$)",42
+135,"United Arab Emirates (UAE)",AE,"Middle East","Western Asia",105,50,29,13,13,"Moderate ($$$)",40
+136,"Yemen",YE,"Middle East","Western Asia",105,50,29,13,13,"Moderate ($$$)",32
+137,"China",CN,"Asia","Eastern Asia",121,58,34,15,15,"Moderate ($$$)",76
+138,"Fiji",FJ,"Oceania","Melanesia",121,58,34,15,15,"Moderate ($$$)",33
+139,"Mongolia",MN,"Asia","Eastern Asia",121,58,34,15,15,"Moderate ($$$)",30
+140,"North Korea",KP,"Asia","Eastern Asia",121,58,34,15,15,"Moderate ($$$)",52
+141,"Papua New Guinea",PG,"Oceania","Melanesia",121,58,34,15,15,"Moderate ($$$)",34
+142,"Solomon Islands",SB,"Oceania","Melanesia",121,58,34,15,15,"Moderate ($$$)",34
+143,"South Korea",KR,"Asia","Eastern Asia",121,58,34,15,15,"Moderate ($$$)",83
+144,"Taiwan",TW,"Asia","Eastern Asia",121,58,34,15,15,"Moderate ($$$)",47
+145,"Vanuatu",VU,"Oceania","Melanesia",121,58,34,15,15,"Moderate ($$$)",34
+146,"Andorra",AD,"Europe","Southern Europe",126,60,35,15,15,"Moderate ($$$)",34
+147,"Cyprus",CY,"Europe","Southern Europe",126,60,35,15,15,"Moderate ($$$)",34
+148,"Greece",GR,"Europe","Southern Europe",126,60,35,15,15,"Moderate ($$$)",95
+149,"Italy",IT,"Europe","Southern Europe",126,60,35,15,15,"Moderate ($$$)",71
+150,"Malta",MT,"Europe","Southern Europe",126,60,35,15,15,"Moderate ($$$)",38
+151,"Portugal",PT,"Europe","Southern Europe",126,60,35,15,15,"Moderate ($$$)",76
+152,"San Marino",SM,"Europe","Southern Europe",126,60,35,15,15,"Moderate ($$$)",34
+153,"Spain",ES,"Europe","Southern Europe",126,60,35,15,15,"Moderate ($$$)",64
+154,"Vatican City (Holy See)",VA,"Europe","Southern Europe",126,60,35,15,15,"Moderate ($$$)",34
+155,"Antigua and Barbuda",AG,"Americas","Caribbean",149,72,42,18,18,"Premium / High-End ($$$$)",38
+156,"Bahamas",BS,"Americas","Caribbean",149,72,42,18,18,"Premium / High-End ($$$$)",34
+157,"Barbados",BB,"Americas","Caribbean",149,72,42,18,18,"Premium / High-End ($$$$)",34
+158,"Cuba",CU,"Americas","Caribbean",149,72,42,18,18,"Premium / High-End ($$$$)",34
+159,"Dominica",DM,"Americas","Caribbean",149,72,42,18,18,"Premium / High-End ($$$$)",34
+160,"Dominican Republic",DO,"Americas","Caribbean",149,72,42,18,18,"Premium / High-End ($$$$)",34
+161,"Grenada",GD,"Americas","Caribbean",149,72,42,18,18,"Premium / High-End ($$$$)",34
+162,"Haiti",HT,"Americas","Caribbean",149,72,42,18,18,"Premium / High-End ($$$$)",33
+163,"Jamaica",JM,"Americas","Caribbean",149,72,42,18,18,"Premium / High-End ($$$$)",34
+164,"Saint Kitts and Nevis",KN,"Americas","Caribbean",149,72,42,18,18,"Premium / High-End ($$$$)",42
+165,"Saint Lucia",LC,"Americas","Caribbean",149,72,42,18,18,"Premium / High-End ($$$$)",34
+166,"Saint Vincent and the Grenadines",VC,"Americas","Caribbean",149,72,42,18,18,"Premium / High-End ($$$$)",34
+167,"Trinidad and Tobago",TT,"Americas","Caribbean",149,72,42,18,18,"Premium / High-End ($$$$)",34
+168,"Denmark",DK,"Europe","Northern Europe",160,77,45,19,19,"Premium / High-End ($$$$)",42
+169,"Japan",JP,"Asia","Eastern Asia",160,77,45,19,19,"Premium / High-End ($$$$)",79
+170,"Kiribati",KI,"Oceania","Micronesia",160,77,45,19,19,"Premium / High-End ($$$$)",34
+171,"Marshall Islands",MH,"Oceania","Micronesia",160,77,45,19,19,"Premium / High-End ($$$$)",34
+172,"Micronesia",FM,"Oceania","Micronesia",160,77,45,19,19,"Premium / High-End ($$$$)",34
+173,"Nauru",NR,"Oceania","Micronesia",160,77,45,19,19,"Premium / High-End ($$$$)",31
+174,"Palau",PW,"Oceania","Micronesia",160,77,45,19,19,"Premium / High-End ($$$$)",34
+175,"Singapore",SG,"Asia","South-Eastern Asia",160,77,45,19,19,"Premium / High-End ($$$$)",66
+176,"United Kingdom (UK)",GB,"Europe","Northern Europe",160,77,45,19,19,"Premium / High-End ($$$$)",66
+177,"Australia",AU,"Oceania","Australia and New Zealand",171,82,48,21,21,"Premium / High-End ($$$$)",97
+178,"New Zealand",NZ,"Oceania","Australia and New Zealand",171,82,48,21,21,"Premium / High-End ($$$$)",97
+179,"Belgium",BE,"Europe","Western Europe",176,84,49,21,21,"Premium / High-End ($$$$)",34
+180,"France",FR,"Europe","Western Europe",176,84,49,21,21,"Premium / High-End ($$$$)",71
+181,"Germany",DE,"Europe","Western Europe",176,84,49,21,21,"Premium / High-End ($$$$)",81
+182,"Luxembourg",LU,"Europe","Western Europe",176,84,49,21,21,"Premium / High-End ($$$$)",34
+183,"Netherlands",NL,"Europe","Western Europe",176,84,49,21,21,"Premium / High-End ($$$$)",68
+184,"Estonia",EE,"Europe","Northern Europe",193,93,54,23,23,"Premium / High-End ($$$$)",34
+185,"Finland",FI,"Europe","Northern Europe",193,93,54,23,23,"Premium / High-End ($$$$)",32
+186,"Ireland",IE,"Europe","Northern Europe",193,93,54,23,23,"Premium / High-End ($$$$)",80
+187,"Latvia",LV,"Europe","Northern Europe",193,93,54,23,23,"Premium / High-End ($$$$)",34
+188,"Lithuania",LT,"Europe","Northern Europe",193,93,54,23,23,"Premium / High-End ($$$$)",34
+189,"Sweden",SE,"Europe","Northern Europe",193,93,54,23,23,"Premium / High-End ($$$$)",44
+190,"Samoa",WS,"Oceania","Polynesia",204,98,57,24,24,"Premium / High-End ($$$$)",34
+191,"Tonga",TO,"Oceania","Polynesia",204,98,57,24,24,"Premium / High-End ($$$$)",34
+192,"Tuvalu",TV,"Oceania","Polynesia",204,98,57,24,24,"Premium / High-End ($$$$)",30
+193,"Iceland",IS,"Europe","Northern Europe",253,121,71,30,30,"Premium / High-End ($$$$)",68
+194,"Liechtenstein",LI,"Europe","Western Europe",253,121,71,30,30,"Premium / High-End ($$$$)",34
+195,"Monaco",MC,"Europe","Western Europe",253,121,71,30,30,"Premium / High-End ($$$$)",34
+196,"Norway",NO,"Europe","Northern Europe",253,121,71,30,30,"Premium / High-End ($$$$)",84
+197,"Switzerland",CH,"Europe","Western Europe",253,121,71,30,30,"Premium / High-End ($$$$)",71
